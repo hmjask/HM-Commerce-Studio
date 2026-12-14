@@ -1,0 +1,36 @@
+name: Check Lalla catalog
+on:
+  push:
+    branches: [catalog/v0.2.0, main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Validate data and catalog rules
+        run: node --test tests/*.test.mjs
+      - name: Install Chromium and Arabic fonts
+        if: hashFiles('tests/browser.mjs') != ''
+        run: |
+          npm ci --ignore-scripts
+          npx playwright install --with-deps chromium
+          sudo apt-get install -y fonts-noto-core
+      - name: Run viewport checks
+        if: hashFiles('tests/browser.mjs') != ''
+        run: node tests/browser.mjs
+      - name: Capture browser results
+        if: always() && hashFiles('evidence/**') != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: HM-Commerce-Studio-V0.2.0-EVIDENCE
+          path: evidence/
+          if-no-files-found: error
