@@ -73,6 +73,13 @@ option{background:var(--paper);color:var(--ink)}
 #reset{margin:-7px 0 8px}
 #products,.related{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px var(--gap)}
 article{min-width:0;display:flex;flex-direction:column;position:relative;gap:6px}
+/* Draw the frame in the grid gap to keep the photo and controls at full width. */
+#products > article{
+  border-radius:var(--radius) var(--radius) 12px 12px;
+  outline:1px solid var(--line);
+  outline-color:color-mix(in srgb, var(--line) 85%, var(--brand));
+  outline-offset:calc(var(--gap) / 3 - 1px);
+}
 .visual,.mainPhoto{width:100%;display:grid;place-items:center;overflow:hidden;background:var(--paper);border-radius:var(--radius);aspect-ratio:1;position:relative;padding:0}
 .visual img,.mainPhoto img{width:100%;height:100%;object-fit:contain;min-height:0;min-width:0}
 .visual{aspect-ratio:5/7}.visual img{aspect-ratio:5/7;transition:transform var(--speed)}
@@ -239,7 +246,16 @@ dialog{border:1px solid var(--jelly-edge)}
 @media(max-width:359px){.bar .logo{font-size:19px;gap:4px}.bar .logo img{width:26px;height:26px}.bar .icon,#contact .btn,.bar #contact .btn{width:36px;min-height:40px}.bar nav{gap:3px}}
 
 /* V0.2.2: unobstructed product photos; contact belongs below the price. */
-article .actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin-top:3px}
+article .actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin-top:3px;position:relative}
+#products > article .actions::before{
+  content:"";
+  position:absolute;
+  inset-inline:0;
+  top:-5px;
+  border-top:1px solid var(--line);
+  border-top-color:color-mix(in srgb, var(--line) 85%, var(--brand));
+  pointer-events:none;
+}
 article .actions .btn{width:100%;min-width:0;min-height:44px;padding:7px 5px;font-size:13px;gap:4px;box-sizing:border-box}
 article .actions .cardContact{background:#158047;color:white;border:1px solid #126A3D;border-radius:12px}
 article .actions .cardContact span{display:inline}
