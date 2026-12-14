@@ -68,7 +68,7 @@ async function rows(page){return page.locator("article").evaluateAll(els=>els.ma
 const ids=async p=>(await rows(p)).map(r=>r.id);
 function validWA(href,product) {
   const u=new URL(href);
-  assert.equal(u.origin+u.pathname,"https://wa.me/393248454214");
+  assert.equal(u.origin+u.pathname,"https://wa.me/212613106123");
   const text=u.searchParams.get("text");
   if(product) for(const bit of [product.name,product.price+" درهم",product.id,base+"#p/"+product.id,"واش مازال متوفر؟"])
     assert.ok(text.includes(bit), bit);
@@ -180,8 +180,11 @@ try {
   await ready(preview);
   await shot(preview,"educational-host-simulation");
   await preview.locator("article .visual").first().click();await preview.waitForSelector("#detail[open]");
-  assert.equal(await preview.locator('a[href*="wa.me"],a[href^="tel:"]').count(),0);
-  check(true,"GitHub Pages host simulation with local files: all WhatsApp actions suppressed");
+  const links=await preview.locator('a[href*="wa.me"]').evaluateAll(els=>els.map(e=>e.href));
+  assert.ok(links.length>=items.length+2);
+  assert.ok(links.every(href=>new URL(href).origin+new URL(href).pathname==="https://wa.me/212613106123"));
+  assert.equal(await preview.locator('a[href^="tel:"]').count(),0);
+  check(true,"Hosted preview simulation: WhatsApp links use the Moroccan number; no telephone links");
   assert.deepEqual(errors,[]);
   report.pass=true;console.log("PASS",report.tests.length);
 } catch (err) {

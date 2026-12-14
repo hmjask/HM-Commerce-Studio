@@ -196,3 +196,44 @@ article .heartButton svg{width:19px;height:19px}
   .hero h1{font-size:47px}
   .hero img{object-fit:cover;object-position:0 40%;width:40%}
 }
+
+/* V0.2.1 — 05A Jelly Lalla Pop, mobile-first identity */
+:root{--canvas:#FFF9F0;--paper:#FFFFFF;--ink:#30242D;--soft:#6C505D;--line:#E6CAD6;--brand:#B31C60;--accent:#FFE3EE;--on-brand:#FFFFFF;--green:#127843;--on-green:#FFFFFF;--hero:#FFD7E8;--hero-title:#38242E;--hero-ink:#543C49;--ring:#9C235F;--radius:18px;--jelly-edge:#38242E;--jelly-yellow:#FFE45C;--jelly-pink:#E92D83;--display:Vazir,Arial,Tahoma,sans-serif}
+:root[data-mode="dark"]{--canvas:#231820;--paper:#33242E;--ink:#FFF3F8;--soft:#E6C6D6;--line:#6D495B;--brand:#FF93C1;--accent:#502B41;--on-brand:#3A1028;--green:#96E1B7;--on-green:#123B26;--hero:#522E43;--hero-title:#FFF2F7;--hero-ink:#FCE0ED;--ring:#FFC4E1;--jelly-edge:#F7D8E9;--jelly-yellow:#FFE45C;--jelly-pink:#FF93C1}
+header{background:var(--paper);border-bottom:1px solid var(--jelly-edge)}
+.bar{gap:7px}.logo{color:var(--ink);font-weight:700;line-height:1.22}.brand-lalla{color:var(--brand)}
+.logo img{border:1.5px solid var(--jelly-edge);border-radius:11px;box-shadow:2px 2px 0 var(--jelly-edge);background:var(--jelly-yellow);padding:3px;flex-shrink:0}
+.logo small{color:var(--soft);font-family:Arial,sans-serif;letter-spacing:1.6px}
+.bar nav{gap:5px}.bar .icon{border:1.5px solid var(--jelly-edge);border-radius:13px;background:var(--accent);width:40px;height:40px;min-height:40px}
+.bar .icon[aria-pressed=true]{background:var(--brand);color:var(--on-brand)}
+#contact .btn{width:40px;height:40px;min-height:40px;border-radius:13px}
+.hero{background:linear-gradient(116deg,var(--hero) 0%,var(--hero) 73%,#FFEAA0 73%);border:1.6px solid var(--jelly-edge);box-shadow:2px 3px 0 var(--jelly-edge);border-radius:20px;margin-block:14px 18px;min-height:116px}
+[data-mode=dark] .hero{background:linear-gradient(116deg,var(--hero) 0%,var(--hero) 73%,#625028 73%)}
+.hero div{width:73%;padding:14px 14px 14px 2px;z-index:1}
+.hero h1{font-size:clamp(20px,5.6vw,34px);line-height:1.5;font-weight:700;margin-bottom:3px}
+.hero p{font-size:12px;line-height:1.65}
+.hero img{height:100%;width:29%;mask-image:none;object-fit:contain;object-position:center;left:2%;bottom:0}
+#cats button{border:1px solid var(--jelly-edge);border-radius:14px;background:var(--paper);font-weight:400;padding-inline:12px}
+#cats [aria-pressed=true]{background:#C91866;color:white;border:1.5px solid var(--jelly-edge);box-shadow:2px 2px 0 var(--jelly-edge);font-weight:700}
+[data-mode=dark] #cats [aria-pressed=true]{background:var(--brand);color:var(--on-brand)}
+.toolbar h2{font-size:clamp(19px,5.3vw,30px);font-weight:700}
+.toolbar h2::before{content:"✿";color:var(--brand);margin-inline-end:5px}
+#sortLabel{border:1px solid var(--jelly-edge);border-radius:12px;background:var(--paper);padding:0 6px}
+#sortLabel select{font-size:12px}
+.visual{border:1px solid var(--jelly-edge);border-radius:18px}
+article .heartButton{border:1px solid var(--jelly-edge);background:var(--paper);color:var(--brand)}
+article .imageContact{position:absolute;top:6px;right:6px;z-index:1;display:inline-flex;align-items:center;justify-content:center;min-height:44px;width:44px;padding:0;border:1px solid #126A3D;border-radius:14px;background:#158047;color:white;box-shadow:0 2px 0 #125B36}
+article .imageContact span{display:none}
+article .imageContact svg{width:23px;height:23px}
+article .imageContact:hover{background:#0D6938}
+article h3{font-weight:700}.price{color:var(--brand)}
+.actions .details{background:var(--accent);border:1px solid var(--jelly-edge);color:var(--brand);border-radius:12px}
+.description .contact{background:#158047;color:white}
+dialog{border:1px solid var(--jelly-edge)}
+@media(max-width:519px){.bar #contact{display:none}.bar .logo{font-size:23px}.logo small{font-size:9px}.hero{min-height:112px}.hero div{width:72%}.hero img{width:28%}.hero p{font-size:12px}.toolbar{gap:4px}#sortLabel svg{display:none}#cats button{padding-inline:10px;font-size:13px}.toolbar h2{font-size:20px}.actions .details{min-height:44px}}
+@media(max-width:359px){.bar .logo{font-size:20px}.bar .icon{width:36px;min-height:40px}.bar nav{gap:4px}#cats button{font-size:12px;padding-inline:8px}.hero h1{font-size:20px}.hero div{width:74%;padding-inline-start:11px}.hero img{width:26%}.toolbar h2{font-size:18px}#sortLabel select{font-size:11px}.toolbar #count{font-size:12px}article .imageContact{width:42px;min-height:44px}}
+@media(min-width:700px){.bar #contact .btn{width:auto;padding-inline:12px}.bar #contact .btn span{display:inline}.hero{min-height:155px}.hero div{width:71%;padding:20px 4%}.hero h1{font-size:36px}.hero p{font-size:16px}.hero img{width:27%;object-fit:contain;object-position:center}.toolbar h2{font-size:29px}#sortLabel select{font-size:14px}article .imageContact{width:auto;padding-inline:10px;gap:6px;font-size:13px}article .imageContact span{display:inline}}
+@media(min-width:980px){.hero{min-height:170px}.hero h1{font-size:39px}.hero img{width:27%;object-fit:contain;object-position:center}.hero p{font-size:17px}}
+
+@media(max-width:519px){.bar #contact{display:flex}.bar #contact .btn{width:40px;height:40px;min-height:40px}.bar .logo{font-size:21px}.bar .logo img{width:30px;height:30px}.bar .logo small{font-size:8px;letter-spacing:1.2px}.bar nav{gap:4px}.bar{column-gap:5px}}
+@media(max-width:359px){.bar .logo{font-size:19px;gap:4px}.bar .logo img{width:26px;height:26px}.bar .icon,#contact .btn,.bar #contact .btn{width:36px;min-height:40px}.bar nav{gap:3px}}

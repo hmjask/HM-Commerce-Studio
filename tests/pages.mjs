@@ -11,7 +11,7 @@ try {
   page.on("pageerror",err=>errors.push(err.message));
   for (let i=0;i<8;i++){
     const res=await page.goto(url+"?v="+process.env.GITHUB_SHA,{waitUntil:"domcontentloaded",timeout:20000});
-    if (res.ok() && await page.locator('meta[name=version][content="0.2.0"]').count()) break;
+    if (res.ok() && await page.locator('meta[name=version][content="0.2.1"]').count()) break;
     await page.waitForTimeout(8000);
   }
   await page.waitForSelector("#products article",{timeout:15000});
@@ -29,9 +29,12 @@ try {
   await page.screenshot({path:"evidence/pages-live.png",fullPage:true});
   await page.goto(url+"#p/LS-0001");
   await page.waitForSelector("#detail[open]");
-  assert.equal(await page.locator('a[href*="wa.me"],a[href^="tel:"]').count(),0);
+  const links=await page.locator('a[href*="wa.me"]').evaluateAll(els=>els.map(e=>e.href));
+  assert.ok(links.length>=expected.length+2);
+  assert.ok(links.every(href=>new URL(href).origin+new URL(href).pathname==="https://wa.me/212613106123"));
+  assert.equal(await page.locator('a[href^="tel:"]').count(),0);
   assert.deepEqual(errors,[]);
-  const result={url,commit:process.env.GITHUB_SHA,images:remote.images,products:expected.length,errors,previewOnly:true};
+  const result={url,commit:process.env.GITHUB_SHA,images:remote.images,products:expected.length,errors,whatsappLinksVerified:true};
   console.log("Verified live educational preview",JSON.stringify(result));
   await writeFile("evidence/pages-live.json",JSON.stringify(result,null,2));
 } finally { await browser.close(); }

@@ -31,7 +31,7 @@ test("links keep the deployment subdirectory, use the requested WhatsApp number 
   assert.equal(link,"https://example.org/shop/#p/LS-0001");
   const url=new URL(whatsapp(item,base));
   assert.equal(url.origin + url.pathname, WA);
-  assert.equal(WA,"https://wa.me/393248454214");
+  assert.equal(WA,"https://wa.me/212613106123");
   for(const value of [item.name, "50 درهم", item.id, link, "واش مازال متوفر؟"])
     assert.ok(url.searchParams.get("text").includes(value));
 });

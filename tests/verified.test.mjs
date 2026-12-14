@@ -25,7 +25,7 @@ test("V0.2.0 references match the checked MAD amounts and the two approved image
       if(field==="card") assert.ok(bytes.length<100000);
     }
     const url=new URL(whatsapp(p,"https://example.com/ma/"));
-    assert.equal(url.pathname,"/393248454214");
+    assert.equal(url.pathname,"/212613106123");
     assert.ok(url.searchParams.get("text").includes("/ma/#p/"+id));
   }
   const paths=readdirSync(new URL("../assets/products/",import.meta.url),{recursive:true}).filter(x=>x.endsWith(".webp"));

@@ -33,9 +33,7 @@ export function button(label, cls, fn, ...children) {
   b.onclick=fn;
   return b;
 }
-export const preview = /(^|\.)github\.io$/i.test(location.hostname);
 export function contact(p) {
-  if (preview) return null;
   const link = node("a","btn contact",icon("wa"),node("span","",p && $("detail").open ? "سولي على هاد المنتوج" : "واتساب"));
   link.href = whatsapp(p, location.href);
   link.target = "_blank";
@@ -62,10 +60,11 @@ export function card(p, eager, saved, toggle) {
   like.setAttribute("aria-pressed",String(saved.has(p.id)));
   like.dataset.like=p.id;
   const actions=node("div","actions",productLink(p,"btn details","التفاصيل"));
-  if(!preview) actions.append(contact(p));
+  const wa=contact(p);
+  wa.classList.add("imageContact");
   const imageAnchor=productLink(p,"visual",picture(p.images[0],"card",eager));
   imageAnchor.setAttribute("aria-label","شوفي "+p.name);
-  return node("article","",imageAnchor,like,node("h3","",productLink(p,"",p.name)),
+  return node("article","",imageAnchor,like,wa,node("h3","",productLink(p,"",p.name)),
     node("p","price",money(p.price)),...(p.unitNeedsReview ? [node("small","unit","عدد القطع خاصّو تأكيد")] : []),actions);
 }
 export function empty(title, hint, action) {

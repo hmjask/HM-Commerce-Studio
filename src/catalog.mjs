@@ -1,5 +1,5 @@
 // Public data only. Private review records are never fetched in the browser.
-export const WA = "https://wa.me/393248454214";
+export const WA = "https://wa.me/212613106123";
 export const money = n => new Intl.NumberFormat("ar-MA-u-nu-latn", {
   useGrouping: false, maximumFractionDigits: 2
 }).format(n) + " درهم";
@@ -20,12 +20,12 @@ export function linkTo(id, base) {
 }
 
 export function enquiry(p, base) {
-  if (!p) return "السلام عليكم، بغيت نسول على منتوج من لالة ستور.";
+  if (!p) return "السلام عليكم لالة ستور 🌸، بغيت نسول على شي منتوج عندكم، الله يخليكم."
   return [
-    "السلام عليكم، بغيت نسول على هاد المنتوج من لالة ستور.",
+    "السلام عليكم لالة ستور 🌸، عجبني هاد المنتوج وبغيت نسول عليه:",
     "", "المنتوج: " + p.name, "الثمن: " + money(p.price),
     "المرجع: " + p.id, "رابط المنتوج: " + linkTo(p.id, base),
-    "", ...(p.unitNeedsReview ? ["شحال من قطعة داخلة فهاد الثمن؟"] : []), "واش مازال متوفر؟"
+    "", ...(p.unitNeedsReview ? ["شحال من قطعة داخلة فهاد الثمن؟"] : []), "واش مازال متوفر؟ وكيفاش نقدر ناخدو؟ شكراً بزاف."
   ].join("\n");
 }
 

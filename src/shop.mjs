@@ -1,5 +1,5 @@
 import { catalog, money, linkTo } from "./catalog.mjs";
-import { $, node, icon, button, picture, card, contact, empty, productLink, preview } from "./ui.mjs";
+import { $, node, icon, button, picture, card, contact, empty, productLink } from "./ui.mjs";
 
 const root = document.documentElement;
 const title = document.title;
@@ -15,7 +15,7 @@ function applyTheme(mode) {
   const dark = mode === "dark";
   $("theme").replaceChildren(icon(dark ? "sun" : "moon"));
   $("theme").setAttribute("aria-label", dark ? "المظهر الفاتح" : "المظهر الداكن");
-  document.querySelector('meta[name="theme-color"]').content = dark ? "#211a1e" : "#fffcf8";
+  document.querySelector('meta[name="theme-color"]').content = dark ? "#231820" : "#FFF9F0";
 }
 applyTheme(root.dataset.mode || "light");
 $("theme").onclick = () => {
@@ -23,12 +23,7 @@ $("theme").onclick = () => {
   try { localStorage.setItem("lalla-theme", root.dataset.mode); } catch {}
 };
 document.querySelectorAll("[data-icon]").forEach(el => el.append(icon(el.dataset.icon)));
-if (!preview) $("contact").append(contact());
-else {
-  document.querySelector(".hero p").textContent = "معاينة تعليمية للتصفّح فقط. البيع والتواصل معطّلان.";
-  $("note").textContent = "معاينة تعليمية فقط · التواصل والبيع معطّلان";
-  $("contact").hidden = true;
-}
+$("contact").append(contact());
 
 function favorite(id) {
   if (saved.has(id)) saved.delete(id);
@@ -55,7 +50,7 @@ function render() {
   $("saved").setAttribute("aria-pressed", String(onlySaved));
   $("sortLabel").hidden = db.products.length < 2;
   $("count").textContent = db.products.length ? "(" + items.length + ")" : "";
-  $("heading").textContent = onlySaved ? "المفضلة" : query ? "نتائج البحث" : db.names.get(category) || "التشكيلة";
+  $("heading").textContent = onlySaved ? "المفضلة" : query ? "نتائج البحث" : db.names.get(category) || "شوفي التشكيلة";
   $("reset").hidden = !(query || onlySaved || category || order !== "new") || !items.length;
   for (const b of $("cats").children) b.setAttribute("aria-pressed", String(b.dataset.category === category));
   const grid = $("products");
@@ -143,8 +138,7 @@ function show(p) {
     if (value) specs.append(node("dt","",label),node("dd","",node("bdi","",value)));
   }
   info.append(specs);
-  if (!preview) info.append(contact(p));
-  else info.append(node("p","","معاينة تعليمية فقط · البيع والتواصل معطّلان"));
+  info.append(contact(p));
   $("info").replaceChildren(node("div","split",gallery(p),info));
   const others = db.select({category:p.category}).filter(x => x.id !== p.id).slice(0,3);
   if (others.length) {
