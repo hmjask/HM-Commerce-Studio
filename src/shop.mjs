@@ -1,5 +1,5 @@
-import { catalog, money, linkTo } from "./catalog.mjs";
-import { $, node, icon, button, picture, card, contact, empty, productLink } from "./ui.mjs";
+import { catalog, money, linkTo } from "./catalog.mjs?v=023";
+import { $, node, icon, button, picture, card, contact, empty, productLink } from "./ui.mjs?v=023";
 
 const root = document.documentElement;
 const title = document.title;

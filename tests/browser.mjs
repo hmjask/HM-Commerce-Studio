@@ -54,7 +54,7 @@ async function ready(page) {
       outOfBounds:bounds.filter(r=>r.left < -1 || r.right>innerWidth+1).length,
       imagesOK:[...document.querySelectorAll("article img")].filter(e=>e.naturalWidth>0).length,
       visibleSearch:document.querySelector(innerWidth<700 ? "#toggleSearch svg" : "#search").getBoundingClientRect().width>12,
-      fonts:document.fonts.check("700 24px Amiri","لالة") && document.fonts.check("400 16px Vazir","سوار"),
+      fonts:document.fonts.check("700 24px Vazir","لالة") && document.fonts.check("400 16px Vazir","سوار"),
       cardBytes:metrics.reduce((n,r)=>n+r.encodedBodySize,0), maxImageMs:Math.round(Math.max(0,...metrics.map(e=>e.duration))),
       domMs:Math.round(performance.getEntriesByType("navigation")[0].domContentLoadedEventEnd)
     };
