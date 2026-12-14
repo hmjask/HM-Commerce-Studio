@@ -25,7 +25,7 @@ export function enquiry(p, base) {
     "السلام عليكم، بغيت نسول على هاد المنتوج من لالة ستور.",
     "", "المنتوج: " + p.name, "الثمن: " + money(p.price),
     "المرجع: " + p.id, "رابط المنتوج: " + linkTo(p.id, base),
-    "", "واش مازال متوفر؟"
+    "", ...(p.unitNeedsReview ? ["شحال من قطعة داخلة فهاد الثمن؟"] : []), "واش مازال متوفر؟"
   ].join("\n");
 }
 
@@ -40,7 +40,7 @@ export function catalog(products, categories) {
   const published = products.filter(p => p.status === "published");
   for (const p of published) {
     if (!/^LS-[0-9]{4,8}$/.test(p.id) || keys.has(p.id) || !names.get(p.category) ||
-        p.currency !== "MAD" || !p.priceConfirmed || p.priceConfirmed !== true ||
+        p.currency !== "MAD" || p.priceConfirmed !== true ||
         !Number.isSafeInteger(Math.round(p.price * 100)) || !(p.price > 0) ||
         p.price !== Math.round(p.price * 100) / 100 || !p.name?.trim() || !p.description?.trim() ||
         !Array.isArray(p.images) || !p.images.length || !p.images.every((im, i) =>
@@ -59,7 +59,8 @@ export function catalog(products, categories) {
       (!saved || saved.has(p.id)) && terms.every(t => keys.get(p.id).includes(t)))
       .sort((a,b) => (order === "asc" ? a.price - b.price :
         order === "desc" ? b.price - a.price : 0) ||
-        Date.parse(b.addedAt) - Date.parse(a.addedAt) || a.id.localeCompare(b.id));
+        Date.parse(b.addedAt) - Date.parse(a.addedAt));
   }
   return { products: published, categories: visible, names, select };
 }
+

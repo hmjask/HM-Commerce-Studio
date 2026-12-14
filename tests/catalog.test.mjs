@@ -35,3 +35,4 @@ test("links keep the deployment subdirectory, use the requested WhatsApp number 
   for(const value of [item.name, "50 درهم", item.id, link, "واش مازال متوفر؟"])
     assert.ok(url.searchParams.get("text").includes(value));
 });
+

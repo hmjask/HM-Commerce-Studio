@@ -17,16 +17,18 @@ jobs:
         with:
           node-version: 22
       - name: Validate data and catalog rules
-        run: node --test tests/*.test.mjs
-      - name: Install Chromium and Arabic fonts
+        run: node --test tests/*.test.mjs && node scripts/build.mjs
+      - name: Install Playwright Chromium
         if: hashFiles('tests/browser.mjs') != ''
         run: |
           npm ci --ignore-scripts
           npx playwright install --with-deps chromium
-          sudo apt-get install -y fonts-noto-core
       - name: Run viewport checks
         if: hashFiles('tests/browser.mjs') != ''
         run: node tests/browser.mjs
+      - name: Check public educational preview
+        if: github.ref == 'refs/heads/main' && github.repository == 'hmjask/HM-Commerce-Studio'
+        run: node tests/pages.mjs
       - name: Capture browser results
         if: always() && hashFiles('evidence/**') != ''
         uses: actions/upload-artifact@v4
@@ -34,3 +36,4 @@ jobs:
           name: HM-Commerce-Studio-V0.2.0-EVIDENCE
           path: evidence/
           if-no-files-found: error
+

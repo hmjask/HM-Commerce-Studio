@@ -18,3 +18,4 @@ __pycache__/
 *.webp
 !assets/products/*/card-*.webp
 !assets/products/*/full-*.webp
+

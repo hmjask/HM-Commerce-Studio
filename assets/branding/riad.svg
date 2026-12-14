@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 280" fill="none">
+<defs>
+ <path id="keyhole" d="M148 288V168C113 130 127 48 247 14c120 34 134 116 99 154v120Z"/>
+ <clipPath id="window"><use href="#keyhole"/></clipPath>
+ <pattern id="tile" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M0 0 16 6 32 0 26 16 32 32 16 26 0 32 6 16Z M8 8H24V24H8Z M16 5 27 16 16 27 5 16Z" stroke="#ba725d" stroke-width=".8"/></pattern>
+ <g id="sprig">
+  <path d="M0 0Q15-41 47-61" stroke="#696848" stroke-width="2"/>
+  <path d="M8-18Q-1-24 0-42Q10-36 8-18M15-28Q30-43 43-34Q33-25 15-28M25-42Q14-60 26-67Q32-54 25-42M36-51Q37-70 57-73Q54-57 36-51" fill="#576c52"/>
+  <path d="M9-20Q24-25 32-19Q19-10 9-20M19-34Q6-42 9-56Q20-50 19-34M32-47Q49-60 60-49Q48-42 32-47" fill="#879367"/>
+ </g>
+ <g id="flowers"><path d="M-3 1Q-19-3-11-18Q3-16 2-4Q10-22 23-10Q19 3 6 3Q13 18 2 22Q-11 16-3 1" fill="#b23559"/><path d="M0 0Q-5-14 3-16Q14-6 0 0Q19-4 16 7Q5 10 0 0Q-4 16-19 6Q-15-2 0 0" fill="#e06079"/><circle r="3" fill="#ffe1a7"/></g>
+ <g id="pots"><path d="M-4-11Q-6-88 12-119M-6-19Q-20-88-50-90M0-15Q39-80 62-77" stroke="#6b6549" stroke-width="4"/><use href="#sprig" transform="translate(-2 -80) rotate(-35)"/><use href="#sprig" transform="translate(0 -35) scale(-1 1) rotate(-20)"/><use href="#sprig" transform="translate(-28 -68) scale(-1 1) rotate(25)"/><use href="#sprig" transform="translate(-2 -56) rotate(20)"/><use href="#sprig" transform="translate(21 -50) rotate(35) scale(.8)"/>
+ <path fill="#bd5c45" d="M-33-42h66L24 0h-48Z"/><path fill="#dd8060" d="M-22-42h55L24 0H-8Z"/><rect x="-37" y="-49" width="74" height="12" rx="4" fill="#a64839"/><path d="M-27-28H27M-26-23H26" stroke="#f6bc83" stroke-width="2"/></g>
+</defs>
+<path d="M0 0H460V280H0Z" fill="url(#tile)" opacity=".16"/>
+<circle cx="247" cy="154" r="202" fill="#f7cfbc" opacity=".55"/>
+<use href="#keyhole" stroke="#bf6b52" stroke-width="44"/><use href="#keyhole" stroke="#ffdfc8" stroke-width="40"/><use href="#keyhole" stroke="url(#tile)" stroke-width="30"/><use href="#keyhole" stroke="#ba634e" stroke-width="12"/>
+<g clip-path="url(#window)">
+ <rect x="108" y="0" width="282" height="290" fill="#fff1d8"/>
+ <circle cx="278" cy="103" r="43" fill="#eca05c"/>
+ <path d="M106 173 206 110 252 144 290 129 360 160V288H106" fill="#f2bc93"/>
+ <path d="M97 171 200 151 245 161 327 122 389 158V280H97" fill="#de866b"/>
+ <path d="M103 173H182V151H207V181H279V143H312V166H360V300H103" fill="#cb6751"/>
+ <path d="M115 153H165V196H207V174H251V202H302V156H322V147H364V285H115" fill="#e99273"/>
+ <path d="M181 155V91H209V155M186 92V77H204V92" fill="#d57453"/><path d="M199 97H209V153H199Z" fill="#ba5941"/>
+ <path d="M179 95H211M183 79H207M195 77V61" stroke="#984539" stroke-width="3"/><circle cx="195" cy="69" r="4" fill="#b66a40"/>
+ <path d="M187 116V106Q191 99 195 106V116M216 191V181H222V191M233 191V181H239V191M288 159V149H294V159" fill="#944534"/>
+ <path d="M112 218H169V198H236V218H277V200H318V180H376V280H112" fill="#faaf86"/>
+ <path d="M222 240H302V225H355V280H222" fill="#d2785e"/>
+ <path d="M182 242V224Q190 205 198 224V242M289 226V213Q294 201 299 213V226" fill="#8f4640"/>
+ <path d="M153 252H357V285H153" fill="#b4594c"/>
+ <path d="M234 78Q239 75 244 81Q248 74 254 76M217 65Q222 62 226 68Q229 63 235 63" stroke="#995143" stroke-width="2" stroke-linecap="round"/>
+</g>
+<path d="M0 262H470" stroke="#c38065" stroke-width="3"/><path d="M0 265H470V280H0" fill="url(#tile)" opacity=".6"/>
+<use href="#pots" transform="translate(381 263) scale(.91)"/><use href="#pots" transform="translate(93 265) scale(.64)"/>
+<path d="M-10 125Q39 104 48 32Q142 31 183-16M15 99Q89 104 103 58M56 36Q16 32 15-8" stroke="#735c40" stroke-width="5"/>
+<use href="#sprig" transform="translate(29 76) rotate(85)"/><use href="#sprig" transform="translate(95 26) rotate(85)"/><use href="#sprig" transform="translate(73 91) rotate(144)"/><use href="#sprig" transform="translate(44 28) rotate(45)"/>
+<use href="#flowers" x="44" y="37"/><use href="#flowers" x="79" y="48"/><use href="#flowers" x="116" y="27"/><use href="#flowers" x="25" y="74"/><use href="#flowers" x="139" y="6"/><use href="#flowers" x="96" y="102"/><use href="#flowers" x="60" y="117"/><use href="#flowers" x="47" y="10"/>
+<g fill="#c37354"><path d="M494 75q0 17 14 17-14 0-14 17 0-17-14-17 14 0 14-17M545 161q0 11 10 11-10 0-10 11 0-11-10-11 10 0 10-11M434 31q0 9 8 9-8 0-8 9 0-9-8-9 8 0 8-9"/></g>
+</svg>

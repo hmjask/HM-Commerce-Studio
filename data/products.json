@@ -1,0 +1,400 @@
+[
+  {
+    "id": "LS-0003",
+    "name": "سوار عريض وخاتم منقوش",
+    "category": "bracelets",
+    "price": 70,
+    "currency": "MAD",
+    "priceConfirmed": true,
+    "color": "لون ذهبي",
+    "description": "السوار فيه صفوف ديال الزواق المفرّغ على شكل معينات، ومعاه خاتم عريض بنقشة قريبة ليه.",
+    "images": [
+      {
+        "card": "assets/products/LS-0003/card-1.webp",
+        "full": "assets/products/LS-0003/full-1.webp",
+        "alt": "سوار عريض وخاتم منقوش، لون ذهبي"
+      }
+    ],
+    "aliases": [
+      "أسورة",
+      "أساور",
+      "دملج",
+      "دمالج",
+      "مضمة",
+      "براسلي",
+      "خواتم",
+      "محبس",
+      "bracelet",
+      "ذهبي",
+      "ذهبية",
+      "إكسسوارات",
+      "اكسسوار",
+      "حلي",
+      "حليّ",
+      "bijoux"
+    ],
+    "status": "published",
+    "addedAt": "2026-12-14",
+    "unit": "السوار والخاتم"
+  },
+  {
+    "id": "LS-0004",
+    "name": "طقم بحلقات عريضة متشابكة",
+    "category": "sets",
+    "price": 125,
+    "currency": "MAD",
+    "priceConfirmed": true,
+    "color": "لون ذهبي",
+    "description": "سلسلة بحلقات كبار داخلين فبعضياتهم، مع سوار وخاتم وحلقات بتصميم متناسق على حامل كحل.",
+    "images": [
+      {
+        "card": "assets/products/LS-0004/card-1.webp",
+        "full": "assets/products/LS-0004/full-1.webp",
+        "alt": "طقم بحلقات عريضة متشابكة، لون ذهبي"
+      }
+    ],
+    "aliases": [
+      "غورميط",
+      "جورميط",
+      "سلسلة",
+      "سلاسل",
+      "عقد",
+      "أساور",
+      "حلق",
+      "خاتم",
+      "خواتم",
+      "ذهبي",
+      "ذهبية",
+      "إكسسوارات",
+      "اكسسوار",
+      "حلي",
+      "حليّ",
+      "bijoux"
+    ],
+    "status": "published",
+    "addedAt": "2026-12-14",
+    "unit": "الطقم المصوّر"
+  },
+  {
+    "id": "LS-0001",
+    "name": "بانطوف شتوي رمادي NY",
+    "category": "home",
+    "price": 50,
+    "currency": "MAD",
+    "priceConfirmed": true,
+    "color": "رمادي غامق وأبيض",
+    "description": "بانطوف ديال الدار مفتوح من اللور، باللون الرمادي الغامق وحروف NY بالبيض. الثمن كيرجع غير للموديل الرمادي بهاد الحروف.",
+    "images": [
+      {
+        "card": "assets/products/LS-0001/card-1.webp",
+        "full": "assets/products/LS-0001/full-1.webp",
+        "alt": "بانطوف شتوي رمادي NY، رمادي غامق وأبيض"
+      }
+    ],
+    "aliases": [
+      "بنتوف",
+      "بانطوفة",
+      "بانتوف",
+      "صباط",
+      "الدار",
+      "شلاكة",
+      "حذاء",
+      "نعال",
+      "شتاء",
+      "شتا",
+      "pantoufle",
+      "slippers"
+    ],
+    "status": "published",
+    "addedAt": "2026-12-14",
+    "unit": "البانطوف الرمادي NY"
+  },
+  {
+    "id": "LS-0005",
+    "name": "خاتم مزوّق بواجهة مربعة",
+    "category": "rings",
+    "price": 50,
+    "currency": "MAD",
+    "priceConfirmed": true,
+    "color": "لون ذهبي",
+    "description": "خاتم بواجهة مربعة فيها نقط لامعة مصطفّة، وتحت منها صفوف صغار بنفس الزواق.",
+    "images": [
+      {
+        "card": "assets/products/LS-0005/card-1.webp",
+        "full": "assets/products/LS-0005/full-1.webp",
+        "alt": "خاتم مزوّق بواجهة مربعة، لون ذهبي"
+      }
+    ],
+    "aliases": [
+      "محبس",
+      "خواتم",
+      "دبل",
+      "دبلة",
+      "باغة",
+      "bague",
+      "ذهبي",
+      "ذهبية",
+      "إكسسوارات",
+      "اكسسوار",
+      "حلي",
+      "حليّ",
+      "bijoux"
+    ],
+    "status": "published",
+    "addedAt": "2026-12-14"
+  },
+  {
+    "id": "LS-0007",
+    "name": "سوار وخاتم بزواق متشابك",
+    "category": "bracelets",
+    "price": 70,
+    "currency": "MAD",
+    "priceConfirmed": true,
+    "color": "لون ذهبي",
+    "description": "سوار بنقشة متشابكة وحواف متموّجة، مع خاتم عريض بنفس ستيل الزواق.",
+    "images": [
+      {
+        "card": "assets/products/LS-0007/card-1.webp",
+        "full": "assets/products/LS-0007/full-1.webp",
+        "alt": "سوار وخاتم بزواق متشابك، لون ذهبي"
+      }
+    ],
+    "aliases": [
+      "أسورة",
+      "أساور",
+      "دملج",
+      "دمالج",
+      "براسلي",
+      "خواتم",
+      "محبس",
+      "bracelet",
+      "ذهبي",
+      "ذهبية",
+      "إكسسوارات",
+      "اكسسوار",
+      "حلي",
+      "حليّ",
+      "bijoux"
+    ],
+    "status": "published",
+    "addedAt": "2026-12-14",
+    "unit": "السوار والخاتم"
+  },
+  {
+    "id": "LS-0008",
+    "name": "سلسلة وحلقات على شكل ورقة",
+    "category": "sets",
+    "price": 50,
+    "currency": "MAD",
+    "priceConfirmed": true,
+    "color": "لون ذهبي",
+    "description": "سلسلة رقيقة بدلاية على شكل ورقة فيها نقش مفرّغ ولمعة على الجنب، وحلقات على شكل وريقات.",
+    "images": [
+      {
+        "card": "assets/products/LS-0008/card-1.webp",
+        "full": "assets/products/LS-0008/full-1.webp",
+        "alt": "سلسلة وحلقات على شكل ورقة، لون ذهبي"
+      }
+    ],
+    "aliases": [
+      "وراق",
+      "وريقة",
+      "شجرة",
+      "عقد",
+      "أقراط",
+      "حلقان",
+      "سلاسل",
+      "طقم",
+      "ذهبي",
+      "ذهبية",
+      "إكسسوارات",
+      "اكسسوار",
+      "حلي",
+      "حليّ",
+      "bijoux"
+    ],
+    "status": "published",
+    "addedAt": "2026-12-14",
+    "unit": "السلسلة والحلقات"
+  },
+  {
+    "id": "LS-0002",
+    "name": "طقم بسلسلة مزدوجة ووريقات",
+    "category": "sets",
+    "price": 120,
+    "currency": "MAD",
+    "priceConfirmed": true,
+    "color": "لون ذهبي",
+    "description": "سلسلة على جوج مستويات، فيها وريقات صغار ودلّاية مدوّرة. فالصورة باينين حتى الحلقات وأساور بنفس الزواق.",
+    "images": [
+      {
+        "card": "assets/products/LS-0002/card-1.webp",
+        "full": "assets/products/LS-0002/full-1.webp",
+        "alt": "طقم بسلسلة مزدوجة ووريقات، لون ذهبي"
+      }
+    ],
+    "aliases": [
+      "سلاسل",
+      "عقد",
+      "حلق",
+      "حلقان",
+      "وراق",
+      "ورق",
+      "ورقة",
+      "أساور",
+      "سوار",
+      "دمالج",
+      "ذهبي",
+      "ذهبية",
+      "إكسسوارات",
+      "اكسسوار",
+      "حلي",
+      "حليّ",
+      "bijoux"
+    ],
+    "status": "published",
+    "addedAt": "2026-12-14",
+    "unit": "الطقم المصوّر"
+  },
+  {
+    "id": "LS-0006",
+    "name": "طقم بدلاية مدوّرة وأساور",
+    "category": "sets",
+    "price": 120,
+    "currency": "MAD",
+    "priceConfirmed": true,
+    "color": "لون ذهبي",
+    "description": "سلسلة رقيقة بدلاية مدوّرة مزوّقة من التحت، مع حلقات وأساور منقوشة باينين على علبة حمرا.",
+    "images": [
+      {
+        "card": "assets/products/LS-0006/card-1.webp",
+        "full": "assets/products/LS-0006/full-1.webp",
+        "alt": "طقم بدلاية مدوّرة وأساور، لون ذهبي"
+      }
+    ],
+    "aliases": [
+      "سلاسل",
+      "عقد",
+      "حلق",
+      "حلقان",
+      "سوار",
+      "دمالج",
+      "أساور",
+      "ذهبي",
+      "ذهبية",
+      "إكسسوارات",
+      "اكسسوار",
+      "حلي",
+      "حليّ",
+      "bijoux"
+    ],
+    "status": "published",
+    "addedAt": "2026-12-14",
+    "unit": "الطقم المصوّر"
+  },
+  {
+    "id": "LS-0009",
+    "name": "حلقات صغار مدوّرين",
+    "category": "earrings",
+    "price": 7,
+    "currency": "MAD",
+    "priceConfirmed": true,
+    "color": "لون ذهبي",
+    "description": "حلقات صغار على شكل كويرات بنقشة لامعة، مرتّبين فبطاقة بيضا.",
+    "images": [
+      {
+        "card": "assets/products/LS-0009/card-1.webp",
+        "full": "assets/products/LS-0009/full-1.webp",
+        "alt": "حلقات صغار مدوّرين، لون ذهبي"
+      }
+    ],
+    "aliases": [
+      "ودينات",
+      "حلق",
+      "اقراط",
+      "أقراط",
+      "وذنين",
+      "ذهبي",
+      "ذهبية",
+      "إكسسوارات",
+      "اكسسوار",
+      "حلي",
+      "حليّ",
+      "bijoux"
+    ],
+    "status": "published",
+    "addedAt": "2026-12-14",
+    "unit": "غالباً زوج واحد، سولي للتأكيد",
+    "unitNeedsReview": true
+  },
+  {
+    "id": "LS-0010",
+    "name": "سلاسل بحلقات مسطّحة",
+    "category": "chains",
+    "price": 100,
+    "currency": "MAD",
+    "priceConfirmed": true,
+    "color": "لون ذهبي",
+    "description": "سلاسل بحلقات عريضة ومسطّحة، باينين فالصورة بأطوال مختلفة.",
+    "images": [
+      {
+        "card": "assets/products/LS-0010/card-1.webp",
+        "full": "assets/products/LS-0010/full-1.webp",
+        "alt": "سلاسل بحلقات مسطّحة، لون ذهبي"
+      }
+    ],
+    "aliases": [
+      "سلسلة",
+      "عقد",
+      "غورميط",
+      "جورميط",
+      "ذهبي",
+      "ذهبية",
+      "إكسسوارات",
+      "اكسسوار",
+      "حلي",
+      "حليّ",
+      "bijoux"
+    ],
+    "status": "published",
+    "addedAt": "2026-12-14",
+    "unit": "خاص تأكيد الموديل وعدد القطع",
+    "unitNeedsReview": true
+  },
+  {
+    "id": "LS-0011",
+    "name": "ساعات يد بواجهات مختلفة",
+    "category": "watches",
+    "price": 50,
+    "currency": "MAD",
+    "priceConfirmed": true,
+    "color": "لون ذهبي",
+    "description": "ثلاثة تصاميم بواجهات مستطيلة ومدوّرة ومربّعة، وحواشي فيها تفاصيل لامعة.",
+    "images": [
+      {
+        "card": "assets/products/LS-0011/card-1.webp",
+        "full": "assets/products/LS-0011/full-1.webp",
+        "alt": "ساعات يد بواجهات مختلفة، لون ذهبي"
+      }
+    ],
+    "aliases": [
+      "ساعة",
+      "مونطة",
+      "مڭانة",
+      "منگانة",
+      "ماڭانة",
+      "montre",
+      "ذهبي",
+      "ذهبية",
+      "إكسسوارات",
+      "اكسسوار",
+      "حلي",
+      "حليّ",
+      "bijoux"
+    ],
+    "status": "published",
+    "addedAt": "2026-12-14",
+    "unit": "غالباً ساعة وحدة، سولي للتأكيد",
+    "unitNeedsReview": true
+  }
+]

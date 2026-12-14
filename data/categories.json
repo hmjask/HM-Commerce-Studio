@@ -1,0 +1,30 @@
+[
+  {
+    "id": "sets",
+    "name": "أطقم الحلي"
+  },
+  {
+    "id": "bracelets",
+    "name": "أساور وخواتم"
+  },
+  {
+    "id": "rings",
+    "name": "خواتم"
+  },
+  {
+    "id": "home",
+    "name": "بانطوف"
+  },
+  {
+    "id": "earrings",
+    "name": "حلقات"
+  },
+  {
+    "id": "chains",
+    "name": "سلاسل"
+  },
+  {
+    "id": "watches",
+    "name": "ساعات"
+  }
+]
