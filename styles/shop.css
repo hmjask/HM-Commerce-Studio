@@ -237,3 +237,14 @@ dialog{border:1px solid var(--jelly-edge)}
 
 @media(max-width:519px){.bar #contact{display:flex}.bar #contact .btn{width:40px;height:40px;min-height:40px}.bar .logo{font-size:21px}.bar .logo img{width:30px;height:30px}.bar .logo small{font-size:8px;letter-spacing:1.2px}.bar nav{gap:4px}.bar{column-gap:5px}}
 @media(max-width:359px){.bar .logo{font-size:19px;gap:4px}.bar .logo img{width:26px;height:26px}.bar .icon,#contact .btn,.bar #contact .btn{width:36px;min-height:40px}.bar nav{gap:3px}}
+
+/* V0.2.2: unobstructed product photos; contact belongs below the price. */
+article .actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin-top:3px}
+article .actions .btn{width:100%;min-width:0;min-height:44px;padding:7px 5px;font-size:13px;gap:4px;box-sizing:border-box}
+article .actions .cardContact{background:#158047;color:white;border:1px solid #126A3D;border-radius:12px}
+article .actions .cardContact span{display:inline}
+article .actions .cardContact svg{width:18px;height:18px}
+article .actions .cardContact:hover{background:#0D6938;color:white}
+.description .detailSave{border:1px solid var(--jelly-edge);background:var(--accent);color:var(--brand);width:100%}
+[aria-pressed=true] .glyph-bookmark{fill:currentColor}
+@media(max-width:359px){article .actions{gap:5px;grid-template-columns:1fr}article .actions .btn{font-size:13px}}

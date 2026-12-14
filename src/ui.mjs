@@ -4,6 +4,7 @@ const paths = {
   search:'<circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/>',
   close:'<path d="M5 5l14 14m0-14L5 19"/>',
   heart:'<path d="M20.7 5.7a5.6 5.6 0 0 0-8 0L12 6.5l-.7-.8a5.6 5.6 0 0 0-8 8L12 22l8.7-8.3a5.6 5.6 0 0 0 0-8Z"/>',
+  bookmark:'<path d="M6 3h12v18l-6-4-6 4Z"/>',
   sun:'<circle cx="12" cy="12" r="4.3"/><path d="M12 1v2m0 18v2M1 12h2m18 0h2M4.2 4.2l1.5 1.5m12.6 12.6 1.5 1.5M4.2 19.8l1.5-1.5M18.3 5.7l1.5-1.5"/>',
   moon:'<path d="M20.8 14.5A9.4 9.4 0 0 1 9.5 3.2a9.5 9.5 0 1 0 11.3 11.3Z"/>',
   sort:'<path d="M7 20V4m-4 4 4-4 4 4m6-4v16m-4-4 4 4 4-4"/>',
@@ -56,16 +57,15 @@ export function productLink(p, cls, child) {
   return a;
 }
 export function card(p, eager, saved, toggle) {
-  const like=button("حفظ " + p.name,"icon heartButton",()=>toggle(p.id),icon("heart"));
-  like.setAttribute("aria-pressed",String(saved.has(p.id)));
-  like.dataset.like=p.id;
-  const actions=node("div","actions",productLink(p,"btn details","التفاصيل"));
   const wa=contact(p);
-  wa.classList.add("imageContact");
+  wa.classList.add("cardContact");
+  const actions=node("div","actions",productLink(p,"btn details","التفاصيل"),wa);
   const imageAnchor=productLink(p,"visual",picture(p.images[0],"card",eager));
   imageAnchor.setAttribute("aria-label","شوفي "+p.name);
-  return node("article","",imageAnchor,like,wa,node("h3","",productLink(p,"",p.name)),
+  const article=node("article","",imageAnchor,node("h3","",productLink(p,"",p.name)),
     node("p","price",money(p.price)),...(p.unitNeedsReview ? [node("small","unit","عدد القطع خاصّو تأكيد")] : []),actions);
+  article.dataset.productId=p.id;
+  return article;
 }
 export function empty(title, hint, action) {
   const img = node("img");

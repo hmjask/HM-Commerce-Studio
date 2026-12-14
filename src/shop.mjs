@@ -31,7 +31,10 @@ function favorite(id) {
   try { localStorage.setItem("lalla-saved", JSON.stringify([...saved])); } catch {}
   if (onlySaved) render();
   document.querySelectorAll("[data-like]").forEach(b => {
-    b.setAttribute("aria-pressed", String(saved.has(b.dataset.like)));
+    const active=saved.has(b.dataset.like);
+    b.setAttribute("aria-pressed",String(active));
+    b.setAttribute("aria-label",active?"حيدي من المفضلة":"حفظي فالمفضلة");
+    b.replaceChildren(icon("bookmark"),active?"حيدي من المفضلة":"حفظي فالمفضلة");
   });
 }
 
@@ -139,6 +142,10 @@ function show(p) {
   }
   info.append(specs);
   info.append(contact(p));
+  const bookmark=button(saved.has(p.id)?"حيدي من المفضلة":"حفظي فالمفضلة","secondary detailSave",()=>favorite(p.id),icon("bookmark"),saved.has(p.id)?"حيدي من المفضلة":"حفظي فالمفضلة");
+  bookmark.dataset.like=p.id;
+  bookmark.setAttribute("aria-pressed",String(saved.has(p.id)));
+  info.append(bookmark);
   $("info").replaceChildren(node("div","split",gallery(p),info));
   const others = db.select({category:p.category}).filter(x => x.id !== p.id).slice(0,3);
   if (others.length) {

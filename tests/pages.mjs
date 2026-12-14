@@ -11,7 +11,7 @@ try {
   page.on("pageerror",err=>errors.push(err.message));
   for (let i=0;i<8;i++){
     const res=await page.goto(url+"?v="+process.env.GITHUB_SHA,{waitUntil:"domcontentloaded",timeout:20000});
-    if (res.ok() && await page.locator('meta[name=version][content="0.2.1"]').count()) break;
+    if (res.ok() && await page.locator('meta[name=version][content="0.2.2"]').count()) break;
     await page.waitForTimeout(8000);
   }
   await page.waitForSelector("#products article",{timeout:15000});
@@ -26,6 +26,8 @@ try {
   assert.equal(remote.scroll,remote.width);
   assert.deepEqual(remote.data,expected);
   assert.equal(remote.images,expected.length);
+  assert.equal(await page.locator("article .heartButton,article .imageContact").count(),0);
+  assert.equal(await page.locator("article .actions .cardContact").count(),expected.length);
   await page.screenshot({path:"evidence/pages-live.png",fullPage:true});
   await page.goto(url+"#p/LS-0001");
   await page.waitForSelector("#detail[open]");

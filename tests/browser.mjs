@@ -61,7 +61,7 @@ async function ready(page) {
   });
 }
 async function rows(page){return page.locator("article").evaluateAll(els=>els.map(e=>({
-  id:e.querySelector("[data-like]").dataset.like,price:e.querySelector(".price").textContent,
+  id:e.dataset.productId,price:e.querySelector(".price").textContent,
   name:e.querySelector("h3").textContent,src:e.querySelector("img")?.getAttribute("src"),
   link:e.querySelector(".visual").getAttribute("href"),wa:e.querySelector(".contact")?.href
 })))}
@@ -131,10 +131,19 @@ try {
     if(width===390)await shot(p,"no-results-"+width);
     await p.locator(".empty button").click();
     assert.deepEqual(await ids(p),expected);
-    await p.locator(".heartButton").first().click();
+    assert.equal(await p.locator("article .heartButton,article .imageContact").count(),0);
+    assert.equal(await p.locator("article .actions .cardContact").count(),items.length);
+    assert.ok(await p.locator("article").evaluateAll(els=>els.every(e=>e.querySelector(".actions .cardContact").getBoundingClientRect().top>=e.querySelector(".visual").getBoundingClientRect().bottom)));
+    await p.locator("article .visual").first().click();
+    await p.waitForSelector("#detail[open] .detailSave");
+    await p.locator(".detailSave").click();
+    await p.locator("#close").click();
     await p.reload();await ready(p);await p.locator("#saved").click();
     assert.deepEqual(await ids(p),[items[0].id]);
-    await p.locator("article .heartButton").click();assert.equal(await p.locator("article").count(),0);
+    await p.locator("article .visual").first().click();
+    await p.waitForSelector("#detail[open] .detailSave");
+    await p.locator(".detailSave").click();await p.locator("#close").click();
+    assert.equal(await p.locator("article").count(),0);
     await ctx.close();
     check(true,width+"px: RTL, images and amounts, search, sort, filter, empty state, reset, detail, zoom, favorites and dark mode");
     await writeFile(dir+"/results.json",JSON.stringify(report,null,2));
