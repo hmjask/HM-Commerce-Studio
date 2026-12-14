@@ -248,3 +248,11 @@ article .actions .cardContact:hover{background:#0D6938;color:white}
 .description .detailSave{border:1px solid var(--jelly-edge);background:var(--accent);color:var(--brand);width:100%}
 [aria-pressed=true] .glyph-bookmark{fill:currentColor}
 @media(max-width:359px){article .actions{gap:5px;grid-template-columns:1fr}article .actions .btn{font-size:13px}}
+
+/* V0.2.4: full-width card contact controls on every viewport. */
+article .actions .btn,article .actions .btn.contact.cardContact{position:static;inset:auto;display:flex;align-items:center;justify-content:center;box-sizing:border-box;width:100%;max-width:100%;min-width:0;min-height:44px;padding:7px 4px;gap:4px;white-space:nowrap;line-height:1.35;font-size:clamp(12px,3.2vw,14px);font-weight:700}
+article .actions .btn.contact.cardContact,article .actions .btn.contact.cardContact:visited{background:#158047;color:#fff;border:1px solid #126A3D;border-radius:12px}
+article .actions .btn.contact.cardContact:hover,article .actions .btn.contact.cardContact:focus-visible{background:#116B3B;color:#fff}
+article .actions .btn.contact.cardContact span{display:inline;color:inherit;white-space:nowrap}
+article .actions .btn.contact.cardContact svg{display:block;width:17px;height:17px;flex:0 0 17px;color:inherit}
+@media(min-width:700px){article .actions .btn,article .actions .btn.contact.cardContact{font-size:14px;padding-inline:6px;gap:5px}}

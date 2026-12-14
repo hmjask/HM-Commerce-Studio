@@ -11,7 +11,7 @@ try {
   page.on("pageerror",err=>errors.push(err.message));
   for (let i=0;i<8;i++){
     const res=await page.goto(url+"?v="+process.env.GITHUB_SHA,{waitUntil:"domcontentloaded",timeout:20000});
-    if (res.ok() && await page.locator('meta[name=version][content="0.2.3"]').count()) break;
+    if (res.ok() && await page.locator('meta[name=version][content="0.2.4"]').count()) break;
     await page.waitForTimeout(8000);
   }
   await page.waitForSelector("#products article",{timeout:15000});

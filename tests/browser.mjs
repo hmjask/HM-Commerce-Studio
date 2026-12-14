@@ -133,6 +133,12 @@ try {
     assert.deepEqual(await ids(p),expected);
     assert.equal(await p.locator("article .heartButton,article .imageContact").count(),0);
     assert.equal(await p.locator("article .actions .cardContact").count(),items.length);
+    assert.ok(await p.locator("article").evaluateAll(els=>els.every(e=>{
+      const a=e.querySelector(".actions .cardContact"),d=e.querySelector(".actions .details"),s=a.querySelector("span"),i=a.querySelector("svg");
+      const r=a.getBoundingClientRect(),dr=d.getBoundingClientRect(),css=getComputedStyle(a);
+      const fits=el=>{const b=el.getBoundingClientRect();return b.left>=r.left-1&&b.right<=r.right+1&&b.top>=r.top-1&&b.bottom<=r.bottom+1};
+      return Math.abs(r.width-dr.width)<=1 && r.height>=44 && fits(s)&&fits(i)&&css.color==="rgb(255, 255, 255)"&&css.backgroundColor==="rgb(21, 128, 71)";
+    })),"Card WhatsApp label and icon must fit the green button");
     assert.ok(await p.locator("article").evaluateAll(els=>els.every(e=>e.querySelector(".actions .cardContact").getBoundingClientRect().top>=e.querySelector(".visual").getBoundingClientRect().bottom)));
     await p.locator("article .visual").first().click();
     await p.waitForSelector("#detail[open] .detailSave");

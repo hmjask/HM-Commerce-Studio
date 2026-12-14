@@ -1,4 +1,4 @@
-import { money, whatsapp } from "./catalog.mjs?v=023";
+import { money, whatsapp } from "./catalog.mjs?v=024";
 
 const paths = {
   search:'<circle cx="10.5" cy="10.5" r="7.5"/><path d="m16 16 5 5"/>',
