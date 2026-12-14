@@ -7,13 +7,13 @@ permissions:
   contents: read
 jobs:
   verify:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 12
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         with:
           persist-credentials: false
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v6
         with:
           node-version: 22
       - name: Validate data and catalog rules
@@ -31,7 +31,7 @@ jobs:
         run: node tests/pages.mjs
       - name: Capture browser results
         if: always() && hashFiles('evidence/**') != ''
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: HM-Commerce-Studio-V0.2.0-EVIDENCE
           path: evidence/
